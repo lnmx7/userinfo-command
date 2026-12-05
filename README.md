@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/userinfo-command)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Slash Commands` `Utility` `Userinfo` `Bot` `Code`
 
 ## 🚀 Setup
