@@ -2,7 +2,7 @@
 
 > A ready slash command /userinfo that shows a clean card with the member's avatar, ID, account age, join date and roles sorted from the highest, and handles users who already left the server.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/userinfo-command)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/userinfo-command)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Slash Commands` `Utility` `Userinfo` `Bot` `Code`
@@ -33,6 +33,6 @@ See [`userinfo.js`](userinfo.js).
 أمر سلاش /userinfo جاهز: يعرض بطاقة جميلة فيها صورة العضو وآيديه وعمر حسابه وتاريخ انضمامه ورتبه مرتبة من الأعلى، مع دعم الأعضاء الذين غادروا السيرفر.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/userinfo-command/releases)
